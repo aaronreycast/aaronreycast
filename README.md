@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Aaron Reyes Castillo 👋</h1>
 <h3 align="center">Robotics Software Engineer · Autonomous Systems</h3>
-<p align="center">Localization &amp; State Estimation · ROS 2 / C++ · On-Robot Validation · Learning-Based Control</p>
+<p align="center">Localization &amp; State Estimation · ROS 2 / C++ · On-Robot Validation</p>
 
 ---
 
